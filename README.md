@@ -10,7 +10,7 @@ Solutions to the Google Agentic AI Skills Validation Workshop, built using the
 |---|-----------|--------|--------|
 | 1 | Real-Time Weather Alerts Agent | 15 | ✅ |
 | 2 | Enhancing Agents with Callbacks | 15 | ✅ |
-| 3 | Developing Multi-Agent Systems | 15 | |
+| 3 | Developing Multi-Agent Systems | 15 | ✅ |
 | 4 | Programming an Agent Workflow | 15 | |
 | 5 | Deploying Agents (Bonus) | 10 | |
 | 6 | Emergency Preparedness Assistant | 40 | |
@@ -32,6 +32,8 @@ challenge_1/
 challenge_2/
   challenge_2_callbacks.ipynb
 challenge_3/
+  challenge_3_multi_agent.ipynb
+challenge_4/
   ...
 ```
 
