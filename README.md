@@ -12,7 +12,7 @@ Solutions to the Google Agentic AI Skills Validation Workshop, built using the
 | 2 | Enhancing Agents with Callbacks | 15 | ✅ |
 | 3 | Developing Multi-Agent Systems | 15 | ✅ |
 | 4 | Programming an Agent Workflow | 15 | ✅ |
-| 5 | Deploying Agents (Bonus) | 10 | |
+| 5 | Deploying Agents (Bonus) | 10 | ✅ |
 | 6 | Emergency Preparedness Assistant | 40 | |
 
 ## Stack
