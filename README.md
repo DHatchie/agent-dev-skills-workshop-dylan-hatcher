@@ -6,14 +6,14 @@ Solutions to the Google Agentic AI Skills Validation Workshop, built using the
 
 ## Challenges
 
-| # | Challenge | Points | Status |
-|---|-----------|--------|--------|
-| 1 | Real-Time Weather Alerts Agent | 15 | ✅ |
-| 2 | Enhancing Agents with Callbacks | 15 | ✅ |
-| 3 | Developing Multi-Agent Systems | 15 | ✅ |
-| 4 | Programming an Agent Workflow | 15 | ✅ |
-| 5 | Deploying Agents (Bonus) | 10 | ✅ |
-| 6 | Emergency Preparedness Assistant | 40 | |
+| # | Challenge |                
+|---|-----------|
+| 1 | Real-Time Weather Alerts Agent|
+| 2 | Enhancing Agents with Callbacks|
+| 3 | Developing Multi-Agent Systems|
+| 4 | Programming an Agent Workflow|
+| 5 | Deploying Agents (Bonus)|
+| 6 | Emergency Preparedness Assistant|
 
 ## Stack
 
@@ -38,7 +38,9 @@ challenge_4/
 challenge_5/
   challenge_5_deploying_agents.ipynb
 challenge_6/
-  ...
+  challenge_6_readynow.ipynb
+  challenge_6_arch_diagram.png
+  challenge_6_arch_diagram.dio (drawio)
 ```
 
 ## Running a Notebook
