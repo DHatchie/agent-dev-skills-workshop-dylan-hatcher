@@ -36,6 +36,8 @@ challenge_3/
 challenge_4/
   challenge_4_agent_workflow.ipynb
 challenge_5/
+  challenge_5_deploying_agents.ipynb
+challenge_6/
   ...
 ```
 
